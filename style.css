@@ -45,6 +45,7 @@ ul a {
     justify-content: center;
     background-color: #1f2937;
     flex-grow: 1;
+    flex-shrink: 0;
     flex-basis: 350px;
 }
 
@@ -95,6 +96,7 @@ button {
     flex-direction: column;
     justify-content: center;
     flex-grow: 1;
+    flex-shrink: 0;
     flex-basis: 350px;
     gap: 16px;
 }
@@ -142,6 +144,7 @@ button {
     align-items: center;
     background-color: #e5e7eb;
     flex-grow: 1;
+    flex-shrink: 0;
     flex-basis: 350px;
 }
 
@@ -167,6 +170,7 @@ button {
     justify-content: center;
     align-items: center;
     flex-grow: 1;
+    flex-shrink: 0;
     flex-basis: 300px;
 }
 
