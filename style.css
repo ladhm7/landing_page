@@ -2,14 +2,23 @@ body {
     display: flex;
     flex-direction: column;
     font-family: 'Roboto', sans-serif;
+    margin: 0;
     /* padding: 0 64px; an attempt to keep content centered */
 }
 
 .header {
     display: flex;
+    justify-content: center;
+    background-color: #1f2937;
+    padding: 12px 0px;
+}
+
+.header-container {
+    display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #1f2937;
+    width: 80vw;
+    padding-top: 8px;
 }
 
 .header-links ul {
@@ -22,6 +31,7 @@ body {
 
 ul a {
     text-decoration: none;
+    color: #f9faf8;
 }
 
 .logo {
@@ -32,9 +42,26 @@ ul a {
 
 .welcome {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
+    justify-content: center;
     background-color: #1f2937;
+    flex-grow: 1;
+    flex-basis: 250px;
+}
+
+.welcome-container {
+    display: flex;
+    align-items: center;
+    width: 80vw;
+}
+
+.welcome .container {
+    flex-grow: 1;
+    padding-right: 16px;
+}
+
+.welcome .image {
+    flex-grow: 1;
+    background-color: white;
 }
 
 /* I don't know how to keep the image and (text + button) the same height */
@@ -42,13 +69,24 @@ ul a {
 .container .main-text {
     font-weight: 900;
     font-size: 48px;
-    /* margin-bottom: ; */
     color: #f9faf8;
 }
 
 .container .subtext {
-    font-size: 18px;
+    font-size: 16px;
     color: #e5e7eb;
+    margin-bottom: 8px;
+}
+
+.welcome .button {
+    background-color: #3882f6;
+    color: white;
+}
+
+button {
+    font-weight: 700;
+    padding: 8px 16px;
+    border-radius: 8px;
 }
 
 .random-information {
