@@ -1,9 +1,9 @@
 body {
+    height: 100vh;
     display: flex;
     flex-direction: column;
     font-family: 'Roboto', sans-serif;
     margin: 0;
-    /* padding: 0 64px; an attempt to keep content centered */
 }
 
 .header {
@@ -94,6 +94,7 @@ button {
     display: flex;
     flex-direction: column;
     justify-content: center;
+    flex-grow: 1;
     flex-basis: 350px;
     gap: 16px;
 }
@@ -138,7 +139,14 @@ button {
     display: flex;
     flex-direction: column;
     justify-content: center;
+    align-items: center;
     background-color: #e5e7eb;
+    flex-grow: 1;
+    flex-basis: 350px;
+}
+
+.quote-container {
+    width: 60vw;
 }
 
 .quote .main-text {
@@ -150,24 +158,48 @@ button {
 
 .quote .who-said-that {
     text-align: right;
-    /* font-size: ; */
-    /* font-weight: ; */
+    font-size: 18px;
+    font-weight: 800;
 }
 
 .come-on {
     display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+    flex-basis: 300px;
+}
+
+.come-on-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
     background-color: #3882f6;
+    width: 70vw;
+    height: 150px;
+    border-radius: 16px;
+}
+
+.come-on .text {
+    color: #f9faf8;
+}
+
+.come-on .main-text {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.come-on button {
+    background-color: #3882f6;
+    border: 2px solid white;
+    color: #f9faf8;
 }
 
 .footer {
     display: flex;
     justify-content: center;
     align-items: center;
-    /* padding: ; */
+    padding: 16px;
     background-color: #1f2937;
+    color: #e5e7eb;
 }
-/* .random-information .text {
-} */
-
-/* .illustration {
-} */
