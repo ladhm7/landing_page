@@ -1,0 +1,43 @@
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: 'Roboto', sans-serif;
+    /* padding: 0 64px; an attempt to keep content centered */
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-links ul {
+    display: flex;
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+ul a {
+    text-decoration: none;
+}
+
+/* .logo {
+    font-weight: 700;
+    font-size: 24px; put the given values
+} */
+
+.welcome {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* I don't know how to keep the image and (text + button) the same height */
+
+/* .container .main-text {
+    font-weight: ;
+    font-size: ;
+    margin-bottom: ;
+} */
