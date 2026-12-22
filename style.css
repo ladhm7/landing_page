@@ -67,6 +67,33 @@ ul a {
     text-align: center;
 }
 
+.quote {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.quote .main-text {
+    /* font-size: ; */
+    font-style: italic;
+}
+
+.quote .who-said-that {
+    text-align: right;
+    /* font-size: ; */
+    /* font-weight: ; */
+}
+
+.come-on {
+    display: flex;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* padding: ; */
+}
 /* .random-information .text {
 } */
 
