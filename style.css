@@ -41,3 +41,34 @@ ul a {
     font-size: ;
     margin-bottom: ;
 } */
+
+.random-information {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* gap: ; */
+}
+
+.random-information .items {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* gap: ; */
+}
+
+.items .item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* gap: ; */
+}
+
+.item .subtext {
+    text-align: center;
+}
+
+/* .random-information .text {
+} */
+
+/* .illustration {
+} */
